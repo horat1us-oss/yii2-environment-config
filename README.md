@@ -1,8 +1,9 @@
 # Yii2 Environment Config
-[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-environment-config/v/stable.png)](https://packagist.org/packages/horat1us/yii2-environment-config)
-[![Total Downloads](https://poser.pugx.org/horat1us/yii2-environment-config/downloads.png)](https://packagist.org/packages/horat1us/yii2-environment-config)
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-environment-config/version)](https://packagist.org/packages/horat1us/yii2-environment-config)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-environment-config/downloads)](https://packagist.org/packages/horat1us/yii2-environment-config)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-environment-config/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-environment-config/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/horat1us/yii2-environment-config/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/yii2-environment-config)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-environment-config/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-environment-config)
+[![License](https://poser.pugx.org/horat1us/yii2-environment-config/license)](https://packagist.org/packages/horat1us/yii2-environment-config)
 
 Main purpose of this package is to integrate 
 [horat1us\environment-config](https://github.com/Horat1us/environment-config)

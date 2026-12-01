@@ -19,10 +19,9 @@ class ConfigTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        $this->config = new class([
+        $this->config = new class ([
             'keyPrefix' => static::PREFIX,
-        ]) extends Environment\Yii2\Config
-        {
+        ]) extends Environment\Yii2\Config {
             public function getEnvironmentKeyPrefixAlias(): string
             {
                 return $this->getEnvironmentKeyPrefix();
