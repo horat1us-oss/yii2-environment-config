@@ -6,7 +6,7 @@
 [![License](https://poser.pugx.org/horat1us/yii2-environment-config/license)](https://packagist.org/packages/horat1us/yii2-environment-config)
 
 Main purpose of this package is to integrate 
-[horat1us\environment-config](https://github.com/Horat1us/environment-config)
+[horat1us\environment-config](https://github.com/horat1us-oss/environment-config)
 and [yii\base\Configurable](https://www.yiiframework.com/doc/api/2.0/yii-base-configurable)
 interface
 
